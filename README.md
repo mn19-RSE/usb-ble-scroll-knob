@@ -6,8 +6,11 @@ The user should be able to plug in into a PC and quickly have a smooth precise s
 
 ## Revisions
 ### REV1
+![rev 1 3d model](rev1.png)
 - Wired USB operation
 - MCU with native USB support
-    - MDBT50Q-1MV2 module
+    - Adafruit KB2040
+	- MDBT50Q-1MV2 module
 - Magnetic encoder
-- Zephyr RTOS?
+	- AS5048A
+- 3D printed enclosure and knob
